@@ -21,7 +21,7 @@ The newest version is under **[Releases](../../releases/latest)**.
 
 | Device | File |
 |---|---|
-| Android phone, tablet, Android TV, **Fire TV Stick** | `ACtionHADashboard-android.apk` |
+| Android phone, tablet, Android TV, **Fire TV Stick** (Android 7.0 or newer; Fire OS 6 or newer) | `ACtionHADashboard-android.apk` |
 | **LG** TV (webOS) | `ACtionHADashboard-lg.ipk` |
 | **Samsung** TV (Tizen) | `ACtionHADashboard-samsung.wgt` |
 
